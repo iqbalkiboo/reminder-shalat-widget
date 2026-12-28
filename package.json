@@ -1,0 +1,30 @@
+{
+  "name": "@pengingat-shalat/extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "build": "wxt build",
+    "typecheck": "tsc --noEmit",
+    "build:chrome": "wxt build && node scripts/build-extension.mjs",
+    "verify:chrome": "node scripts/verify-extension.mjs",
+    "package:chrome": "node scripts/verify-extension.mjs && node scripts/package-extension.mjs",
+    "test:e2e:extension": "node e2e/extension-smoke.mjs",
+    "check:privacy": "node scripts/check-privacy.mjs",
+    "test": "pnpm -r test"
+  },
+  "dependencies": {
+    "@pengingat-shalat/content": "workspace:*",
+    "@pengingat-shalat/core": "workspace:*",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.0",
+    "@wxt-dev/module-react": "^1.1.0",
+    "typescript": "^5.5.4",
+    "wxt": "^0.19.13"
+  }
+}

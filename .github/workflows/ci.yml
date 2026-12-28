@@ -1,0 +1,60 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 8.15.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+      - run: pnpm install --no-frozen-lockfile
+      - name: Validasi konten
+        run: pnpm --filter @pengingat-shalat/content validate
+      - name: Pemeriksaan privasi (tanpa permintaan jaringan)
+        run: node scripts/check-privacy.mjs
+      - name: Build + verifikasi ekstensi Chrome
+        run: |
+          pnpm build:chrome
+          pnpm verify:chrome
+      - name: Kemas zip ekstensi
+        run: node scripts/package-extension.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: extension-chrome-unpacked
+          path: dist/chrome-unpacked
+
+  # E2E ekstensi: butuh Chromium Playwright; dijalankan terpisah agar CI inti tetap cepat.
+  e2e-extension:
+    runs-on: ubuntu-latest
+    needs: checks
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 8.15.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+      - run: pnpm install --no-frozen-lockfile
+      - name: Build ekstensi
+        run: pnpm build:chrome
+      - name: Pasang Playwright Chromium
+        run: |
+          mkdir -p .pw
+          npm install --prefix .pw playwright@1.65.2
+          npx playwright install chromium
+      - name: E2E ekstensi
+        run: node e2e/extension-smoke.mjs
+        env:
+          PLAYWRIGHT_PATH: ${{ github.workspace }}/.pw/node_modules/playwright
