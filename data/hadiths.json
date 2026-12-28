@@ -1,0 +1,510 @@
+[
+  {
+    "id": "h-001",
+    "arabic": "لاَ تَغْضَبْ وَلَكَ الْجَنَّةُ",
+    "translationId": "Jangan marah, maka bagimu surga.",
+    "source": {
+      "collection": "HR. Ath-Thabrani"
+    },
+    "grade": "hasan",
+    "gradeSource": "Rujukan: Mozaik Inilah (https://mozaik.inilah.com/dakwah/hadis-pendek-dan-artinya) (HR. Ath-Thabrani)",
+    "tags": [
+      "akhlak",
+      "amarah",
+      "sabar"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-002",
+    "arabic": "مَا تَجَرَّعَ عَبْدٌ جُرْعَةً أَفْضَلُ عِنْدَ اللهِ مِنْ جُرْعَةِ غَيْظٍ كَظَمَهَا ابْتِغَاءَ وَجْهِ اللهِ تَعَالَى",
+    "translationId": "Tidak ada tegukan yang lebih utama di sisi Allah bagi seorang hamba daripada tegukan amarah yang ia tahan demi mencari ridha Allah Ta’ala.",
+    "source": {
+      "collection": "HR. Ahmad & Ath-Thabrani"
+    },
+    "grade": "hasan",
+    "gradeSource": "Rujukan: Mozaik Inilah (https://mozaik.inilah.com/dakwah/hadis-pendek-dan-artinya) (HR. Ahmad dan Ath-Thabrani)",
+    "tags": [
+      "sabar",
+      "amarah",
+      "akhlak"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-003",
+    "arabic": "وَمَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ",
+    "translationId": "Barang siapa menempuh suatu jalan untuk menuntut ilmu, Allah akan memudahkan baginya jalan menuju surga.",
+    "source": {
+      "collection": "HR. Muslim"
+    },
+    "grade": "sahih",
+    "gradeSource": "Dinilai sahih oleh Imam Muslim",
+    "tags": [
+      "ilmu",
+      "jalan-allah"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-004",
+    "arabic": "لَا فَقْرَ أَشَدُّ مِنَ الْجَهْلِ",
+    "translationId": "Tidak ada kemiskinan yang lebih parah daripada kebodohan.",
+    "source": {
+      "collection": "HR. Ibnu Hibban"
+    },
+    "grade": "sahih",
+    "gradeSource": "Dinilai sahih oleh Ibnu Hibban; Rujukan: Mozaik Inilah (https://mozaik.inilah.com/dakwah/hadis-pendek-dan-artinya)",
+    "tags": [
+      "ilmu",
+      "akhlak"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-005",
+    "arabic": "أَكْثِرُوا ذِكْرَ هَاذِمِ اللَّذَّاتِ: الْمَوْتِ",
+    "translationId": "Perbanyaklah mengingat penghancur segala kenikmatan, yaitu kematian.",
+    "source": {
+      "collection": "HR. At-Tirmidzi & An-Nasa’i"
+    },
+    "grade": "sahih",
+    "gradeSource": "Dinilai sahih oleh Ibnu Hibban; Rujukan: Mozaik Inilah (https://mozaik.inilah.com/dakwah/hadis-pendek-dan-artinya)",
+    "tags": [
+      "kematian",
+      "dzikir",
+      "akhirat"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-006",
+    "arabic": "لَقِّنُوا مَوْتَاكُمْ لَا إِلَهَ إِلَّا اللهُ",
+    "translationId": "Tuntunlah orang yang sedang sekarat di antara kalian dengan kalimat “Laa ilaaha illallah”.",
+    "source": {
+      "collection": "HR. Muslim, Abu Daud, At-Tirmidzi, An-Nasa’i & Ibnu Majah"
+    },
+    "grade": "sahih",
+    "gradeSource": "Dinilai sahih oleh Imam Muslim",
+    "tags": [
+      "tauhid",
+      "kematian"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-007",
+    "arabic": "اِقْرَؤُوا عَلَى مَوْتَاكُمْ يس",
+    "translationId": "Bacakanlah Surah Yasin kepada orang yang menjelang mati di antara kalian.",
+    "source": {
+      "collection": "HR. Abu Daud & An-Nasa’i"
+    },
+    "grade": "sahih",
+    "gradeSource": "Dinilai sahih oleh Ibnu Hibban; Rujukan: Mozaik Inilah (https://mozaik.inilah.com/dakwah/hadis-pendek-dan-artinya)",
+    "tags": [
+      "kematian",
+      "quran"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-008",
+    "arabic": "زَجَرَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَنْ يُبَالَ فِي الْمَاءِ الرَّاكِدِ",
+    "translationId": "Rasulullah shallallahu ‘alaihi wa sallam melarang kencing di air yang menggenang.",
+    "source": {
+      "collection": "HR. Ahmad"
+    },
+    "grade": "hasan",
+    "gradeSource": "Rujukan: Mozaik Inilah (https://mozaik.inilah.com/dakwah/hadis-pendek-dan-artinya) (HR. Ahmad)",
+    "tags": [
+      "kebersihan",
+      "lingkungan"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-009",
+    "arabic": "الْفِطْرَةُ خَمْسٌ أَوْ خَمْسٌ مِنَ الْفِطْرَةِ: الْخِتَانُ، وَالِاسْتِحْدَادُ، وَتَقْلِيمُ الْأَظْفَارِ، وَنَتْفُ الْإِبِطِ، وَقَصُّ الشَّارِبِ",
+    "translationId": "Fitrah itu ada lima: khitan, mencukur bulu kemaluan, memotong kuku, mencabut bulu ketiak, dan mencukur kumis.",
+    "source": {
+      "collection": "HR. Al-Bukhari & Muslim"
+    },
+    "grade": "sahih",
+    "gradeSource": "Dinilai sahih oleh Imam Bukhari dan Muslim",
+    "tags": [
+      "kebersihan",
+      "fitrah"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-010",
+    "arabic": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ",
+    "translationId": "Sebaik-baik kalian adalah orang yang mempelajari Al-Qur’an dan mengajarkannya.",
+    "source": {
+      "collection": "HR. Al-Bukhari"
+    },
+    "grade": "sahih",
+    "gradeSource": "Dinilai sahih oleh Imam Bukhari",
+    "tags": [
+      "quran",
+      "ilmu"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-011",
+    "arabic": "لَيْسَ الْمُؤْمِنُ بِالطَّعَّانِ وَلَا اللَّعَّانِ وَلَا الْفَاحِشِ وَلَا الْبَذِيءِ",
+    "translationId": "Seorang mukmin bukanlah orang yang suka mencela, suka melaknat, berkata keji, maupun berkata kotor.",
+    "source": {
+      "collection": "HR. At-Tirmidzi",
+      "number": "1977"
+    },
+    "grade": "hasan",
+    "gradeSource": "Dinilai hasan oleh Imam Tirmidzi",
+    "tags": [
+      "akhlak",
+      "lisan"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-012",
+    "arabic": "خَيْرُ النَّاسِ أَنْفَعُهُمْ لِلنَّاسِ",
+    "translationId": "Sebaik-baik manusia adalah yang paling bermanfaat bagi manusia lainnya.",
+    "source": {
+      "collection": "HR. Ahmad"
+    },
+    "grade": "hasan",
+    "gradeSource": "Rujukan: Mozaik Inilah (https://mozaik.inilah.com/dakwah/hadis-pendek-dan-artinya) (HR. Ahmad)",
+    "tags": [
+      "kebaikan",
+      "akhlak"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-013",
+    "arabic": "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيُحْسِنْ إِلَى جَارِهِ",
+    "translationId": "Barang siapa beriman kepada Allah dan hari akhir, hendaklah ia berbuat baik kepada tetangganya.",
+    "source": {
+      "collection": "HR. Al-Bukhari"
+    },
+    "grade": "sahih",
+    "gradeSource": "Dinilai sahih oleh Imam Bukhari",
+    "tags": [
+      "akhlak",
+      "tetangga",
+      "kebaikan"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-014",
+    "arabic": "أَيُّمَا امْرَأَةٍ أَصَابَتْ بَخُورًا فَلَا تَشْهَدْ مَعَنَا الْعِشَاءَ الْآخِرَةَ",
+    "translationId": "Wanita mana pun yang memakai wewangian, janganlah ia hadir bersama kami dalam shalat Isya yang terakhir.",
+    "source": {
+      "collection": "HR. Muslim"
+    },
+    "grade": "sahih",
+    "gradeSource": "Dinilai sahih oleh Imam Muslim",
+    "tags": [
+      "akhlak",
+      "wanita",
+      "shalat",
+      "isya"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-015",
+    "arabic": "فَلَا يَغْرِسُ الْمُسْلِمُ غَرْسًا فَيَأْكُلَ مِنْهُ إِنْسَانٌ وَلَا دَابَّةٌ وَلَا طَيْرٌ إِلَّا كَانَ لَهُ صَدَقَةً إِلَى يَوْمِ الْقِيَامَةِ",
+    "translationId": "Tidaklah seorang Muslim menanam tanaman lalu dimakan oleh manusia, hewan, atau burung, kecuali itu menjadi sedekah baginya sampai hari kiamat.",
+    "source": {
+      "collection": "HR. Muslim",
+      "number": "1552"
+    },
+    "grade": "sahih",
+    "gradeSource": "Dinilai sahih oleh Imam Muslim",
+    "tags": [
+      "sedekah",
+      "lingkungan"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-016",
+    "arabic": "مَنْ قَطَعَ سِدْرَةً صَوَّبَ اللهُ رَأْسَهُ فِي النَّارِ",
+    "translationId": "Barang siapa menebang pohon sidrah, Allah akan menjerumuskan kepalanya ke dalam neraka.",
+    "source": {
+      "collection": "HR. Abu Daud, Al-Baihaqi & An-Nasa’i"
+    },
+    "grade": "sahih",
+    "gradeSource": "Dinilai sahih oleh Al-Albani; Rujukan: Mozaik Inilah (https://mozaik.inilah.com/dakwah/hadis-pendek-dan-artinya)",
+    "tags": [
+      "lingkungan",
+      "akhirat"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-017",
+    "arabic": "أَيُّ الصَّدَقَةِ أَفْضَلُ؟ قَالَ: صَدَقَةٌ فِي رَمَضَانَ",
+    "translationId": "Rasulullah ditanya, “Sedekah apakah yang paling utama?” Beliau menjawab, “Sedekah di bulan Ramadan.”",
+    "source": {
+      "collection": "HR. At-Tirmidzi"
+    },
+    "grade": "hasan",
+    "gradeSource": "Dinilai hasan oleh Imam Tirmidzi",
+    "tags": [
+      "sedekah",
+      "ramadan"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-018",
+    "arabic": "مَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+    "translationId": "Barang siapa menghidupkan malam Ramadan dengan iman dan mengharap pahala, diampuni dosa-dosanya yang telah lalu.",
+    "source": {
+      "collection": "HR. Al-Bukhari & Muslim"
+    },
+    "grade": "sahih",
+    "gradeSource": "Dinilai sahih oleh Imam Bukhari dan Muslim",
+    "tags": [
+      "ramadan",
+      "ibadah",
+      "shalat"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-019",
+    "arabic": "وَالصَّدَقَةُ تُطْفِئُ الْخَطِيئَةَ كَمَا يُطْفِئُ الْمَاءُ النَّارَ، وَصَلَاةُ الرَّجُلِ مِنْ جَوْفِ اللَّيْلِ",
+    "translationId": "Sedekah memadamkan dosa sebagaimana air memadamkan api, begitu pula shalat seseorang di tengah malam.",
+    "source": {
+      "collection": "HR. At-Tirmidzi & Ibnu Majah",
+      "number": "2616 & 3973"
+    },
+    "grade": "hasan",
+    "gradeSource": "Dinilai hasan oleh Imam Tirmidzi; Rujukan: Mozaik Inilah (https://mozaik.inilah.com/dakwah/hadis-pendek-dan-artinya)",
+    "tags": [
+      "sedekah",
+      "shalat",
+      "tahajud",
+      "malam"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-020",
+    "arabic": "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ",
+    "translationId": "Senyummu di hadapan saudaramu adalah sedekah bagimu.",
+    "narrator": "Abu Dzar Al-Ghifari radhiyallahu ‘anhu",
+    "source": {
+      "collection": "HR. At-Tirmidzi"
+    },
+    "grade": "hasan",
+    "gradeSource": "Dinilai hasan oleh Imam Tirmidzi; Rujukan: Mozaik Inilah (https://mozaik.inilah.com/dakwah/hadis-pendek-dan-artinya)",
+    "tags": [
+      "sedekah",
+      "akhlak"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-021",
+    "arabic": "إِنَّ أَحَبَّ الْأَعْمَالِ إِلَى اللهِ بَعْدَ الْفَرَائِضِ إِدْخَالُ السُّرُورِ عَلَى الْمُسْلِمِ",
+    "translationId": "Amalan yang paling dicintai Allah setelah kewajiban-kewajiban adalah menyenangkan hati seorang Muslim.",
+    "narrator": "Abdullah bin Abbas radhiyallahu ‘anhuma",
+    "source": {
+      "collection": "HR. Ath-Thabrani"
+    },
+    "grade": "hasan",
+    "gradeSource": "Rujukan: Mozaik Inilah (https://mozaik.inilah.com/dakwah/hadis-pendek-dan-artinya) (HR. Ath-Thabrani)",
+    "tags": [
+      "kebaikan",
+      "akhlak"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-022",
+    "arabic": "آيَةُ الْمُنَافِقِ ثَلَاثٌ: إِذَا حَدَّثَ كَذَبَ، وَإِذَا وَعَدَ أَخْلَفَ، وَإِذَا اؤْتُمِنَ خَانَ",
+    "translationId": "Tanda orang munafik ada tiga: jika berbicara ia berdusta, jika berjanji ia mengingkari, dan jika diberi amanah ia berkhianat.",
+    "source": {
+      "collection": "HR. Al-Bukhari & Muslim"
+    },
+    "grade": "sahih",
+    "gradeSource": "Dinilai sahih oleh Imam Bukhari dan Muslim",
+    "tags": [
+      "akhlak",
+      "munafik"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-023",
+    "arabic": "وَيْلٌ لِلَّذِي يُحَدِّثُ فَيَكْذِبُ لِيُضْحِكَ بِهِ الْقَوْمَ، وَيْلٌ لَهُ، وَيْلٌ لَهُ",
+    "translationId": "Celakalah orang yang berbicara lalu berdusta agar orang lain tertawa; celakalah baginya, celakalah baginya.",
+    "source": {
+      "collection": "HR. Abu Daud"
+    },
+    "grade": "hasan",
+    "gradeSource": "Rujukan: Mozaik Inilah (https://mozaik.inilah.com/dakwah/hadis-pendek-dan-artinya) (HR. Abu Daud)",
+    "tags": [
+      "akhlak",
+      "lisan"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-024",
+    "arabic": "صَلِّ الصَّلَاةَ لِوَقْتِهَا",
+    "translationId": "Kerjakanlah shalat pada waktunya.",
+    "source": {
+      "collection": "HR. Muslim"
+    },
+    "grade": "sahih",
+    "gradeSource": "Dinilai sahih oleh Imam Muslim",
+    "tags": [
+      "shalat",
+      "waktu"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-025",
+    "arabic": "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ ضَيْفَهُ",
+    "translationId": "Barang siapa beriman kepada Allah dan hari akhir, hendaklah ia memuliakan tamunya.",
+    "source": {
+      "collection": "HR. Al-Bukhari"
+    },
+    "grade": "sahih",
+    "gradeSource": "Dinilai sahih oleh Imam Bukhari",
+    "tags": [
+      "akhlak",
+      "tamu"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-026",
+    "arabic": "مَنْ سَتَرَ مُسْلِمًا سَتَرَهُ اللهُ يَوْمَ الْقِيَامَةِ",
+    "translationId": "Barang siapa menutupi (aib) seorang Muslim, Allah akan menutupi (aib)nya pada hari kiamat.",
+    "source": {
+      "collection": "HR. Al-Bukhari & Muslim"
+    },
+    "grade": "sahih",
+    "gradeSource": "Dinilai sahih oleh Imam Bukhari dan Muslim",
+    "tags": [
+      "akhlak",
+      "kebaikan"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-027",
+    "arabic": "الطُّهُورُ شَطْرُ الْإِيمَانِ",
+    "translationId": "Kesucian adalah sebagian dari iman.",
+    "source": {
+      "collection": "HR. Muslim"
+    },
+    "grade": "sahih",
+    "gradeSource": "Dinilai sahih oleh Imam Muslim",
+    "tags": [
+      "kebersihan",
+      "iman"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-028",
+    "arabic": "لَا تَبَاغَضُوا وَلَا تَحَاسَدُوا وَلَا تَدَابَرُوا",
+    "translationId": "Janganlah kalian saling membenci, saling mendengki, dan saling berpaling (memutus hubungan).",
+    "source": {
+      "collection": "HR. Muslim"
+    },
+    "grade": "sahih",
+    "gradeSource": "Dinilai sahih oleh Imam Muslim",
+    "tags": [
+      "akhlak",
+      "ukhuwah"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  },
+  {
+    "id": "h-030",
+    "arabic": "مَنْ قَتَلَ عُصْفُورًا عَبَثًا عَذَّبَهُ اللهُ يَوْمَ الْقِيَامَةِ",
+    "translationId": "Barang siapa membunuh seekor burung dengan sia-sia, Allah akan menyiksanya pada hari kiamat.",
+    "source": {
+      "collection": "HR. Muslim"
+    },
+    "grade": "sahih",
+    "gradeSource": "Dinilai sahih oleh Imam Muslim",
+    "tags": [
+      "akhlak",
+      "lingkungan",
+      "hewan"
+    ],
+    "reviewedBy": "Tim Pengembang Pengingat Shalat (rujukan: Mozaik Inilah)",
+    "reviewedAt": "2026-12-23",
+    "status": "approved"
+  }
+]
