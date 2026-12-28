@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 8.15.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+      - run: pnpm install --no-frozen-lockfile
+      - name: Validasi konten
+        run: pnpm validate:content
+      - name: Typecheck
+        run: pnpm typecheck
+      - name: Unit test
+        run: pnpm test
+      - name: Build web
+        run: pnpm build
+      - name: Budget bundle web (≤250 KB gzip)
+        run: node scripts/check-web-budget.mjs
+      - name: Pemeriksaan privasi (tanpa permintaan jaringan)
+        run: node scripts/check-privacy.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: web-dist
+          path: dist

@@ -1,0 +1,126 @@
+[
+  {
+    "id": "s-qobliyah-fajr",
+    "title": "Qobliyah Subuh",
+    "contexts": [
+      "fajr"
+    ],
+    "timing": "before",
+    "rakats": "2 rakaat",
+    "description": "Dua rakaat sebelum shalat Subuh, lebih baik daripada dunia dan seisinya.",
+    "evidenceHadithIds": [],
+    "status": "draft"
+  },
+  {
+    "id": "s-dzikir-pagi",
+    "title": "Dzikir Pagi",
+    "contexts": [
+      "fajr"
+    ],
+    "timing": "after",
+    "description": "Dzikir pagi setelah shalat Subuh hingga matahari terbit.",
+    "evidenceHadithIds": [],
+    "status": "draft"
+  },
+  {
+    "id": "s-dhuha",
+    "title": "Shalat Dhuha",
+    "contexts": [
+      "dhuha"
+    ],
+    "timing": "window",
+    "rakats": "2-12 rakaat",
+    "description": "Shalat Dhuha pada jendela waktunya, minimal dua rakaat.",
+    "evidenceHadithIds": [],
+    "status": "draft"
+  },
+  {
+    "id": "s-qobliyah-dhuhr",
+    "title": "Qobliyah Dzuhur",
+    "contexts": [
+      "dhuhr"
+    ],
+    "timing": "before",
+    "rakats": "4 rakaat",
+    "description": "Empat rakaat sebelum shalat Dzuhur.",
+    "evidenceHadithIds": [],
+    "status": "draft"
+  },
+  {
+    "id": "s-ba'diyah-dhuhr",
+    "title": "Ba'diyah Dzuhur",
+    "contexts": [
+      "dhuhr"
+    ],
+    "timing": "after",
+    "rakats": "2 rakaat",
+    "description": "Dua rakaat setelah shalat Dzuhur.",
+    "evidenceHadithIds": [],
+    "status": "draft"
+  },
+  {
+    "id": "s-qobliyah-asr",
+    "title": "Qobliyah Ashar",
+    "contexts": [
+      "asr"
+    ],
+    "timing": "before",
+    "rakats": "4 rakaat",
+    "description": "Empat rakaat sebelum Ashar (amalan hasan, bersifat pilihan).",
+    "evidenceHadithIds": [],
+    "status": "draft"
+  },
+  {
+    "id": "s-ba'diyah-maghrib",
+    "title": "Ba'diyah Maghrib",
+    "contexts": [
+      "maghrib"
+    ],
+    "timing": "after",
+    "rakats": "2 rakaat",
+    "description": "Dua rakaat setelah shalat Maghrib, disertai dzikir petang.",
+    "evidenceHadithIds": [],
+    "status": "draft"
+  },
+  {
+    "id": "s-ba'diyah-isha",
+    "title": "Ba'diyah Isya dan Witir",
+    "contexts": [
+      "isha"
+    ],
+    "timing": "after",
+    "rakats": "2 rakaat + Witir",
+    "description": "Dua rakaat setelah Isya, kemudian shalat Witir.",
+    "evidenceHadithIds": [],
+    "status": "draft"
+  },
+  {
+    "id": "s-tahajud",
+    "title": "Shalat Tahajud",
+    "contexts": [
+      "isha"
+    ],
+    "timing": "window",
+    "rakats": "2 rakaat hingga 8+ rakaat",
+    "description": "Shalat Tahajud pada sepertiga malam terakhir.",
+    "evidenceHadithIds": [
+      "h-019"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "s-dzikir-ba'da-shalat",
+    "title": "Dzikir Setelah Shalat",
+    "contexts": [
+      "fajr",
+      "dhuhr",
+      "asr",
+      "maghrib",
+      "isha"
+    ],
+    "timing": "after",
+    "description": "Dzikir dan doa setelah setiap shalat fardhu.",
+    "evidenceHadithIds": [],
+    "status": "draft"
+  }
+]

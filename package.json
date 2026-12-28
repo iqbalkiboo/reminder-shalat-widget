@@ -1,0 +1,36 @@
+{
+  "name": "pengingat-shalat-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "packageManager": "pnpm@8.15.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit && pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "validate:content": "pnpm --filter @pengingat-shalat/content validate",
+    "check:web:budget": "node scripts/check-web-budget.mjs",
+    "check:privacy": "node scripts/check-privacy.mjs",
+    "test:e2e:web": "node e2e/web-smoke.mjs"
+  },
+  "dependencies": {
+    "@pengingat-shalat/content": "workspace:*",
+    "@pengingat-shalat/core": "workspace:*",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2",
+    "workbox-window": "^7.4.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.8",
+    "vite-plugin-pwa": "^0.20.5"
+  }
+}

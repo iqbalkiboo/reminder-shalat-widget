@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0F514A;
+  --color-primary-dark: #0A3D37;
+  --color-primary-light: #E7F0EE;
+  --color-accent: #C89D54;
+  --color-accent-light: #F5EDDD;
+  --color-ivory: #F7F5EF;
+  --color-surface: #FFFFFF;
+  --color-ink: #132220;
+  --color-ink-soft: #5A6B67;
+  --color-line: #E3E0D5;
+  --color-danger: #B4453A;
+}
+
+body {
+  background-color: var(--color-ivory);
+  color: var(--color-ink);
+}
+
+@keyframes shrink {
+  from { transform: scaleX(1); }
+  to { transform: scaleX(0); }
+}
