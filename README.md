@@ -32,3 +32,11 @@ pnpm test:e2e:web         # smoke E2E (butuh playwright, PLAYWRIGHT_PATH opsiona
 
 - `IMPLEMENTATION_PLAN.md` — rencana implementasi lengkap
 - `docs/` — tata kelola konten, lisensi aset, kebijakan privasi, status
+
+---
+
+> **Catatan repo:** repo GitHub `iqbalkiboo/reminder-shalat-widget` memuat tiga bagian produk
+> dalam satu repo (dipecah dari monorepo asal):
+> - branch `main` — **web** (PWA, isi repo ini)
+> - branch `extension` — **ekstensi browser** (Chrome/Edge MV3)
+> - branch `apps` — **widget desktop** (Rust/GPUI)
